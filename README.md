@@ -8,7 +8,7 @@ etcd is a distributed reliable key-value store for the most critical data of a d
 - Fast: benchmarked 10,000 writes/sec
 - Reliable: properly distributed using Raft
 
-This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 PgVillage uses stolon for HA cluster management, which in turn uses etcd for consensus and config management.
 
 Requirements
